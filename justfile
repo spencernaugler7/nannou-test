@@ -1,5 +1,6 @@
-#set shell := ["python", "-c"]
 set windows-shell := ["powershell.exe", "-NoLogo", "-Command"]
+
+set dotenv-load
 
 [default]
 run:
